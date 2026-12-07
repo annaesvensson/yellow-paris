@@ -1,6 +1,6 @@
 # Paris 1.0.1
 
-Paris är ett elegant tema. Designad av Anna Svensson.
+Paris är ett elegant tema. Tillägg för Yellow. Designad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

@@ -1,6 +1,6 @@
 # Paris 1.0.1
 
-Paris ist ein elegantes Theme. Entworfen von Anna Svensson.
+Paris ist ein elegantes Theme. Erweiterung für Yellow. Entworfen von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
